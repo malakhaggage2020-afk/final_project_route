@@ -4,7 +4,7 @@ An application that generates concise summaries of English news articles using a
 
 ## Demo
 
-- **Live app:** <STREAMLIT_APP_URL>
+- **Live app:** <[STREAMLIT_APP_URL](https://finalprojectroute-lbtrdy8tmjclveubdtzddm.streamlit.app/)>
 - **Fine-tuned model on Hugging Face:** https://huggingface.co/final_project_route/t5-summarizer
 
 ## Project Overview
