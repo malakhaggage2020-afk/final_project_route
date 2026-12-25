@@ -1,1 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
 
+# Virtual Environment
+.venv/
+venv/
+
+# Model files
+t5-final/
+*.safetensors
+*.bin
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
