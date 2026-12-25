@@ -9,7 +9,7 @@ An application that generates concise summaries of English news articles using a
 
 ## Project Overview
 
-The project uses Natural Language Processing (NLP) and Deep Learning to summarize long articles automatically (abstractive summarization).
+The project uses Natural Language Processing (NLP) and Deep Learning to summarize long articles automatically .
 
 Users paste an article into the application and get a short summary with one click.
 
@@ -117,6 +117,7 @@ final_project_route/
 - Developed the Lead-3 baseline model.
 - Fine-tuned T5-small and BART-base models.
 - Compared model performance and selected T5-small for the application.
+- prepared the GitHub repository.
 
 ### 2. Mahmoud Hassan – Application Development
 - Evaluated the models using ROUGE metrics.
@@ -125,7 +126,7 @@ final_project_route/
 - Integrated the fine-tuned T5-small model with the application.
 - Developed the prediction module for generating summaries.
 - Tested the model integration and application functionality.
-- Organized the project files and prepared the GitHub repository and documentation.
+- Organized the project files and prepared README.
 
 ## Acknowledgements
 
