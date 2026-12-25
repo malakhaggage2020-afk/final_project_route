@@ -8,7 +8,7 @@ from .preprocess import clean_article
 
 LOCAL_MODEL = Path(__file__).resolve().parent.parent / "t5-final"
 
-HUB_MODEL = "final_project_route/t5-summarizer"
+HUB_MODEL = "Malak-gad24/t5-summarize"
 
 
 @lru_cache(maxsize=1)
