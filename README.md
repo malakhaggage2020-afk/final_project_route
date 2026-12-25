@@ -58,8 +58,8 @@ Notes:
 ## Run Locally
 
 ```bash
-git clone <REPOSITORY_URL>
-cd <REPOSITORY_FOLDER>
+git clone <[REPOSITORY_URL](https://github.com/malakhaggage2020-afk/final_project_route)>
+cd <final_project_route>
 pip install -r requirements.txt
 streamlit run app.py
 ```
@@ -75,7 +75,7 @@ Open the local URL displayed in your terminal. The first run downloads the model
 ## Project Structure
 
 ```text
-Article-Summarization/
+final_project_route/
 │
 ├── model/
 │   ├── __init__.py
